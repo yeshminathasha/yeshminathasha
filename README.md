@@ -1,127 +1,246 @@
-# 👋 Hi, I'm Yeshmi Nathasha
+<!-- =============== HEADER =============== -->
 
-### Software Engineering Undergraduate | Manual QA Engineer | Business Analyst | Project Coordination
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Bridging+Business+and+Technology;Ensuring+Software+Quality;Turning+Requirements+into+Solutions;Exploring+Applied+Artificial+Intelligence" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:091E3A,50:203A43,100:2C5364&text=YESHMI%20NATHASHA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Business%20%7C%20Technology%20%7C%20Quality%20%7C%20Innovation&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=3" width="100%" />
-</p>
+### Software Engineering Undergraduate | Manual QA Engineer | Business Analyst
 
-## ✨ About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Bridging+Business+and+Technology;Ensuring+Quality+Through+Testing;Transforming+Requirements+into+Solutions;Coordinating+Projects+%26+People;Exploring+Applied+Artificial+Intelligence" />
 
-I'm a Computer Science undergraduate with a passion for connecting business needs with practical technology solutions.
-
-Currently, I am pursuing my academic journey in **Computer Science with Applied Artificial Intelligence**, while building my professional career in the software industry.
-
-I have approximately **1 year of professional experience** at **Techsonic Information Systems (Pvt) Ltd**, a hospitality software solutions provider, gaining practical exposure to:
-
-- 🧪 **Manual Quality Assurance:** Test case design, functional testing, defect identification, validation and reporting.
-- 📊 **Business Analysis:** Understanding client requirements, gathering information, documenting business needs and communicating with stakeholders.
-- 🚀 **Project Management:** Coordinating multiple projects, following up on deliverables, supporting implementation activities and monitoring project progress.
-- 🏨 **Hospitality Technology:** Working with hospitality management software, including PMS, POS, Inventory and related business operations.
-
-I enjoy working at the intersection of people, processes and technology.
-
-## 🎓 Education
-
-**BSc in Computer Science with Applied Artificial Intelligence**
-
-- Completing 3rd year: February 2027
-- Progressing to final year: 2027
-
-**Higher National Diploma in Software Engineering**
-
-- Software Engineering background with practical development experience.
-
-## 💼 Professional Experience
-
-**Techsonic Information Systems (Pvt) Ltd**
-
-*Manual QA | Business Analysis | Project Coordination*
-
-- Performed manual testing of software functionalities and business workflows.
-- Prepared and executed test scenarios and test cases.
-- Identified, documented and followed up on software defects.
-- Communicated with clients to understand business requirements.
-- Assisted with requirement gathering and documentation.
-- Coordinated multiple projects and followed up on project activities.
-- Supported hospitality software implementation and client-related activities.
-
-## 🧠 Core Competencies
-
-| Area | Skills |
-|---|---|
-| Quality Assurance | Manual Testing, Test Cases, Bug Reporting, Functional Testing |
-| Business Analysis | Requirement Gathering, Documentation, Client Communication |
-| Project Management | Project Coordination, Task Tracking, Team Collaboration |
-| Development | React, Java, Spring Boot, JavaScript, C# |
-| Database | MySQL, Oracle, MongoDB, SQL Server |
-| Tools | Git, GitHub, Postman, VS Code, Figma |
-
-## 🛠️ Technology Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cs,cpp,c,js,react,nodejs,spring,html,css,bootstrap,dotnet,mongodb,mysql,oracle,git,github,postman,figma,vscode,linux" />
-</p>
-
-## 🚀 Featured Projects
-
-Here are some areas of my software development journey:
-
-- **Automated Usability Evaluation Tool** – Exploring automated usability evaluation through web application analysis.
-- **Smart Hospital Queue Management System** – A web-based healthcare queue management solution.
-- **SafeYou Campus** – A campus safety application with SOS and location-based features.
-- **Smart Health System** – A full-stack healthcare application using React and Spring Boot.
-
-*Visit my repositories to explore my development work.*
-
-## 🎯 Currently Focused On
-
-- 🌱 Advancing my knowledge of Artificial Intelligence and Machine Learning.
-- 🧪 Improving software testing and automation skills.
-- 📊 Strengthening Business Analysis and requirement engineering skills.
-- 🚀 Developing project management and leadership capabilities.
-- 💻 Building practical applications using modern development technologies.
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yeshminathasha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeshminathasha&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yeshminathasha&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="mailto:yeshminathasha@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<p>
+  <a href="https://github.com/yeshminathasha">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://linkedin.com/in/yeshminathasha">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/yeshminathasha">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/yeshminathasha">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="mailto:yeshminathasha@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
-<p align="center">
-  <i>"Great software is built when technology, people, and purpose come together."</i>
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm a technology enthusiast passionate about building better software, understanding business needs, and delivering meaningful digital solutions.
+
+Currently pursuing a **BSc in Computer Science with Applied Artificial Intelligence**, while gaining hands-on industry experience in software quality assurance, business analysis, and project coordination.
+
+With approximately **1 year of industry experience** at **Techsonic Information Systems (Pvt) Ltd**, a hospitality software solutions provider, I have developed practical experience across different areas of the software development and implementation lifecycle.
+
+```yaml
+name: Yeshmi Nathasha
+education: Computer Science with Applied Artificial Intelligence
+academic_status: Completing 3rd Year | February 2027
+industry_experience: Approximately 1 Year
+
+professional_roles:
+  - Manual Quality Assurance
+  - Business Analysis
+  - Project Coordination
+
+interests:
+  - Software Quality Engineering
+  - Business & Technology
+  - Artificial Intelligence
+  - Software Development
+  - Process Improvement
+
+mindset: Continuous Learning & Innovation
+```
+
+## 💼 Professional Journey
+
+<details open>
+<summary><b>Techsonic Information Systems (Pvt) Ltd</b> — Software Industry Experience</summary>
+
+<br/>
+
+**Manual QA | Business Analysis | Project Coordination**
+
+**Quality Assurance**
+- Conducting manual and functional testing.
+- Designing and executing test cases and test scenarios.
+- Identifying, documenting and tracking software defects.
+- Validating business workflows and software functionalities.
+
+**Business Analysis**
+- Gathering and understanding client requirements.
+- Communicating with clients and stakeholders.
+- Supporting requirement documentation and validation.
+- Bridging business expectations with technical solutions.
+
+**Project Coordination**
+- Coordinating and following up on multiple projects.
+- Monitoring project progress and deliverables.
+- Supporting implementation activities.
+- Collaborating with internal teams and clients.
+
+**Industry Exposure:** Hospitality Management Software | PMS | POS | Inventory | Implementation
+
+</details>
+
+## 🎓 Academic Background
+
+| Qualification | Status |
+|---|---|
+| BSc Computer Science with Applied Artificial Intelligence | Completing 3rd Year – February 2027 |
+| Higher National Diploma in Software Engineering | Academic background |
+| Diploma in Software Engineering | Academic background |
+
+**Next milestone:** Progressing into the final year of my Computer Science degree in 2027.
+
+---
+
+## 🧩 What I Bring to the Table
+
+<div align="center">
+
+| Expertise | Focus Areas |
+|:---:|:---|
+| 🧪 Quality Assurance | Manual Testing · Test Cases · Defect Reporting |
+| 📊 Business Analysis | Requirements · Documentation · Client Communication |
+| 🚀 Project Coordination | Project Tracking · Team Collaboration · Implementation |
+| 💻 Development | Frontend · Backend · Full-Stack Fundamentals |
+| 🤖 Applied AI | Artificial Intelligence · Machine Learning Exploration |
+
+</div>
+
+## ⚙️ Technology & Tools
+
+**Programming Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,c,js,ts,kotlin" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yeshminathasha&label=Profile%20Views&color=0e75b6&style=flat" />
+**Frontend & Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,spring,html,css,bootstrap,dotnet" />
 </p>
 
-<p align="center">
-  ✨ Always learning. Always improving. Always building.
+**Databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,oracle" />
 </p>
+
+**Development & Collaboration Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,linux" />
+</p>
+
+## 🚀 Selected Projects
+
+A collection of academic and personal projects demonstrating my development journey.
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧪 Automated Usability Evaluation
+
+A web-based tool designed to evaluate website usability through automated analysis and predefined evaluation rules.
+
+**Focus:** Web Development · Automation · Usability
+
+</td>
+<td width="50%">
+
+### 🏥 Smart Hospital Queue
+
+A hospital queue management solution designed to improve patient flow and appointment handling.
+
+**Focus:** React · Spring Boot · MongoDB
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛡️ SafeYou Campus
+
+A campus safety application featuring SOS functionality, location-based safety features and emergency assistance.
+
+**Focus:** React Native · Expo · Supabase
+
+</td>
+<td width="50%">
+
+### 🩺 Smart Health System
+
+A full-stack healthcare management application supporting digital healthcare workflows.
+
+**Focus:** React · Spring Boot · MySQL
+
+</td>
+</tr>
+</table>
+
+## 📈 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yeshminathasha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeshminathasha&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=yeshminathasha&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/yeshminathasha/yeshminathasha/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+*Note: Configure the GitHub Actions workflow in the repository to generate this animation.*
+
+## 🌱 Currently Growing
+
+- 🤖 Exploring Applied Artificial Intelligence and Machine Learning.
+- 🧪 Improving QA methodologies and software testing automation.
+- 📊 Strengthening Business Analysis and requirement engineering.
+- 🚀 Developing project coordination and leadership capabilities.
+- 💻 Building practical software solutions using modern technologies.
+
+## 🤝 Let's Connect & Collaborate
+
+I'm always interested in connecting with people, sharing knowledge, exploring new technologies and collaborating on meaningful projects.
+
+<div align="center">
+
+<a href="mailto:yeshminathasha@gmail.com">
+<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/yeshminathasha">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/yeshminathasha">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Great things happen when business understanding meets technological innovation."**
+
+<img src="https://komarev.com/ghpvc/?username=yeshminathasha&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:091E3A&height=100&section=footer" width="100%" />
+
+</div>
